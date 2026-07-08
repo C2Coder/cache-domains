@@ -51,6 +51,11 @@
       "domain_files": ["nexusmods.txt"]
     },
     {
+      "name": "nodejs",
+      "description": "CDN for Node.js downloads",
+      "domain_files": ["nodejs.txt"]
+    },
+    {
       "name": "nintendo",
       "description": "CDN for Nintendo consoles",
       "domain_files": ["nintendo.txt"]
